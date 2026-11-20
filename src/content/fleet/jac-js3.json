@@ -8,16 +8,16 @@
     "10,4 km/l en ciudad",
     "SUV"
   ],
-  "image": "vehicles/jac-js3.webp",
+  "image": "vehicles/jac-js2.webp",
   "detail": {
     "description": "SUV compacto y versátil, ideal para conductores que buscan economía, comodidad y practicidad.",
     "images": [
       {
-        "src": "vehicles/jac-js3-front.webp",
+        "src": "vehicles/jac-js2-front.webp",
         "alt": "JAC JS2 2027 vista frontal"
       },
       {
-        "src": "vehicles/jac-js3-rear.webp",
+        "src": "vehicles/jac-js2-rear.webp",
         "alt": "JAC JS2 2027 vista trasera"
       }
     ],

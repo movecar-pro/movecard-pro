@@ -1,0 +1,16 @@
+---
+/** /politica-de-privacidad — Política de Privacidad con URL propia (QA C8). */
+import BaseLayout from '@layouts/BaseLayout.astro';
+import LegalDocument from '@components/sections/LegalDocument.astro';
+import { legalDocs } from '@lib/content';
+---
+
+<BaseLayout
+  title="Política de Privacidad — Movecar.pro"
+  description="Política de Privacidad de Movecar.pro: tratamiento de datos personales y derechos del titular."
+  active=""
+>
+  <main>
+    <LegalDocument doc={legalDocs.privacy} />
+  </main>
+</BaseLayout>

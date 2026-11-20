@@ -51,12 +51,14 @@ const SITE_URL = (import.meta.env.PUBLIC_SITE_URL ?? 'https://movecar.pro').repl
 
 /** Metadatos por defecto para <head>. */
 export const SITE = {
-  name: 'MoveCar Pro',
-  shortName: 'MoveCar',
+  name: 'Movecar.pro',
+  shortName: 'Movecar.pro',
   url: SITE_URL,
-  defaultTitle: 'MoveCar Pro — Genera ingresos sin auto propio',
+  defaultTitle: 'Movecar.pro — Genera ingresos sin auto propio',
   defaultDescription:
-    'Súmate a la plataforma de electromovilidad más moderna de Chile. Genera ingresos manejando un vehículo eléctrico con seguro, mantención, carga y soporte 24/7 incluidos.',
+    'Arrienda un vehículo eléctrico o a combustión con seguro y mantención incluidos, y genera ingresos en tu turno. Postulación 100% online en Movecar.pro.',
   locale: 'es_CL',
-  ogImage: `${IMAGE_BASE}/og/og-default.jpg`,
+  // T9: og-default.jpg no existe en el repo. Mientras no haya una imagen OG diseñada
+  // (1200×630), se usa un auto de la flota. Cada página puede pasar su propia `image`.
+  ogImage: `${IMAGE_BASE}/vehicles/jac-e-coolray.png`,
 } as const;

@@ -27,6 +27,7 @@ const heroCars = (await getCollection('fleet'))
         {hero.titleRest}
       </h3>
       <p class="hero__subtitle" data-gsap="hero-subtitle">{hero.subtitle}</p>
+      <p class="hero__note" data-gsap="hero-subtitle">{hero.note}</p>
     </div>
 
     {/* Carrusel transparente auto-rotatorio (oculto en móvil vía CSS) */}
@@ -92,6 +93,12 @@ const heroCars = (await getCollection('fleet'))
     margin: 0;
     font-size: var(--fs-lead);
     line-height: 1.55;
+    color: var(--ink-700);
+  }
+  .hero__note {
+    margin: 0;
+    font-size: var(--fs-small);
+    line-height: 1.4;
     color: var(--ink-700);
   }
   .hero__cta {

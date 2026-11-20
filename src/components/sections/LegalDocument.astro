@@ -1,0 +1,147 @@
+---
+/**
+ * LegalDocument — renderiza un documento legal (Términos / Privacidad) como página
+ * con URL propia (QA C8). Usa los mismos datos que antes mostraba el modal del
+ * footer (`legalDocs` en src/lib/content.ts).
+ */
+type LegalBlock = string | { list: string[] } | { sub: string } | { table: string[][] };
+interface Props {
+  doc: {
+    title: string;
+    updated: string;
+    sections: { heading: string; body: LegalBlock[] }[];
+  };
+}
+const { doc } = Astro.props;
+---
+
+<section class="mc-section legal">
+  <article class="mc-container legal__doc">
+    <h1 class="legal__title">{doc.title}</h1>
+    {doc.updated && <p class="legal__updated">{doc.updated}</p>}
+    {
+      doc.sections.map((s) => (
+        <section class="legal__section">
+          <h2>{s.heading}</h2>
+          {s.body.map((b) =>
+            typeof b === 'string' ? (
+              <p>{b}</p>
+            ) : 'sub' in b ? (
+              <h3 class="legal__sub">{b.sub}</h3>
+            ) : 'table' in b ? (
+              <div class="legal__table-wrap">
+                <table class="legal__table">
+                  <thead>
+                    <tr>
+                      {b.table[0].map((c) => (
+                        <th scope="col">{c}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {b.table.slice(1).map((r) => (
+                      <tr>
+                        {r.map((c) => (
+                          <td>{c}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : (
+              <ul class="legal__list">
+                {b.list.map((li) => (
+                  <li>{li}</li>
+                ))}
+              </ul>
+            ),
+          )}
+        </section>
+      ))
+    }
+  </article>
+</section>
+
+<style>
+  .legal {
+    background: var(--white);
+  }
+  .legal__doc {
+    max-width: 860px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .legal__title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: var(--fw-semibold);
+    font-size: var(--fs-h2);
+    color: var(--text-strong);
+  }
+  .legal__updated {
+    margin: -8px 0 0;
+    font-size: var(--fs-small);
+    color: var(--ink-700);
+  }
+  .legal__section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .legal__section h2 {
+    margin: 12px 0 0;
+    font-family: var(--font-sans);
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-body-lg);
+    color: var(--text-strong);
+  }
+  .legal__sub {
+    margin: 10px 0 0;
+    font-family: var(--font-sans);
+    font-weight: var(--fw-semibold);
+    font-size: var(--fs-body);
+    color: var(--text-strong);
+  }
+  .legal__section p {
+    margin: 0;
+    font-size: var(--fs-small);
+    line-height: 1.65;
+    color: var(--text-body);
+  }
+  .legal__table-wrap {
+    overflow-x: auto;
+  }
+  .legal__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--fs-small);
+    color: var(--text-body);
+  }
+  .legal__table th,
+  .legal__table td {
+    padding: 8px 10px;
+    border: 1px solid var(--border-subtle);
+    text-align: left;
+    line-height: 1.4;
+  }
+  .legal__table th {
+    background: var(--surface-subtle);
+    font-weight: var(--fw-semibold);
+    color: var(--text-strong);
+  }
+  .legal__list {
+    margin: 0;
+    padding-left: 22px;
+    list-style: disc;
+  }
+  .legal__list li {
+    font-size: var(--fs-small);
+    line-height: 1.6;
+    color: var(--text-body);
+  }
+  .legal__list li + li {
+    margin-top: 6px;
+  }
+</style>

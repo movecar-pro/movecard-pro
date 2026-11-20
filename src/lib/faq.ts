@@ -2,8 +2,10 @@
  * ============================================================
  * PREGUNTAS FRECUENTES — contenido completo del sitio.
  * ------------------------------------------------------------
- * Transcrito de "MOVECAR_Preguntas_Frecuentes_Web_v4.1" respetando
- * categorías, orden y jerarquía (párrafos + listas).
+ * Base: "MOVECAR_Preguntas_Frecuentes_Web_v4.1", corregida en nov-2026
+ * contra el QA (contratos AM/PM v1.7 y Full v1.3; ver FAQ v5.0). Si la web
+ * difiere del contrato, prevalece el contrato. Pendiente: reemplazar por el
+ * texto íntegro de la FAQ v5.0 cuando Legal lo apruebe.
  *
  * Estructura: categorías numeradas → preguntas → respuesta como
  * secuencia de bloques (string = párrafo, {list} = viñetas).
@@ -39,7 +41,7 @@ export const faqCategories: FaqCategory[] = [
           {
             list: [
               'Cédula de identidad vigente',
-              'Licencia de conducir vigente',
+              'Licencia de conducir clase B vigente, con al menos 3 años de antigüedad',
               'Certificado de antecedentes sin delitos graves',
               'Hoja de vida del conductor sin infracciones graves',
             ],
@@ -55,7 +57,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Necesito tener cuenta de Uber para postular?',
         a: [
-          'Sí, contar con una cuenta de Uber Driver activa es un requisito operativo esencial. Si aún no tienes una, el equipo de MoveCar te guía en el proceso de creación y habilitación durante el onboarding.',
+          'Sí, contar con una cuenta de Uber Driver activa es un requisito operativo esencial. Si aún no tienes una, el equipo de Movecar.pro te guía en el proceso de creación y habilitación durante el onboarding.',
         ],
       },
       {
@@ -88,11 +90,11 @@ export const faqCategories: FaqCategory[] = [
           'El proceso tiene 5 etapas:',
           {
             list: [
-              'Postula (día 1): completas tus datos y la encuesta de perfil',
-              'Evaluación (día 1–2): revisamos tus documentos y antecedentes',
-              'Entrevista (día 2–3): nos conocemos y resolvemos tus dudas',
-              'Onboarding (día 3–4): firmas el contrato y te capacitamos en la app',
-              'Entrega (día 4): recibes tu auto y empiezas a generar',
+              'Postula: completas tus datos y la encuesta de perfil',
+              'Evaluación: revisamos tus documentos y antecedentes',
+              'Entrevista: nos conocemos y resolvemos tus dudas',
+              'Onboarding (45 minutos): firmas el contrato y te capacitamos en la App Movecar',
+              'Entrega: recibes tu auto entre 48 y 72 horas después del onboarding',
             ],
           },
         ],
@@ -100,13 +102,13 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Cuánto tiempo demora el proceso hasta recibir el auto?',
         a: [
-          'Alrededor de 4 días desde que postulas, según disponibilidad de autos y lo rápido que completes cada paso.',
+          'Depende de la disponibilidad de autos y de lo rápido que completes cada paso. Si tu postulación es aprobada, quedas en lista de espera hasta que haya un auto disponible para tu plan. Una vez completado el onboarding, la entrega se realiza entre 48 y 72 horas después.',
         ],
       },
       {
         q: '¿Me pueden rechazar en el proceso?',
         a: [
-          'Sí. En la etapa de precalificación y en la entrevista existen puntos de decisión donde MoveCar puede no aprobar la postulación, principalmente si no se cumplen los requisitos mínimos de perfil, documentación o ajuste al modelo. Los conductores rechazados quedan registrados en la base de datos para futura evaluación.',
+          'Sí. En la etapa de precalificación y en la entrevista existen puntos de decisión donde Movecar.pro puede no aprobar la postulación, principalmente si no se cumplen los requisitos mínimos de perfil, documentación o ajuste al modelo. Si no eres aprobado, puedes volver a postular después de 3 meses.',
         ],
       },
     ],
@@ -116,9 +118,9 @@ export const faqCategories: FaqCategory[] = [
     title: 'Planes y arriendo',
     items: [
       {
-        q: '¿Qué planes de arriendo ofrece MoveCar?',
+        q: '¿Qué planes de arriendo ofrece Movecar.pro?',
         a: [
-          'MoveCar tiene seis planes de arriendo, según el tipo de vehículo y el turno',
+          'Movecar.pro tiene seis planes de arriendo, según el tipo de vehículo y el turno',
           {
             list: [
               'MoveElectric AM (eléctrico, turno diurno): horario 06:00 a 18:00 hrs — 2,79 UF/semana',
@@ -134,7 +136,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Hay un tiempo mínimo de arriendo?',
         a: [
-          'Sí. La permanencia mínima es de 12 semanas. Si terminas antes, se aplica la multa por término anticipado del contrato, con descuento si reasignamos el auto a otro conductor.',
+          'Sí. La permanencia mínima es de 6 semanas. Si terminas antes, se aplica una multa por cada semana que falte para completarla, calculada con la fórmula del contrato (canon fijo más el canon variable al tope de kilómetros de tu plan).',
         ],
       },
       {
@@ -144,9 +146,9 @@ export const faqCategories: FaqCategory[] = [
           {
             list: [
               'Vehículo habilitado y configurado para Uber y apps similares',
-              'Seguro vehicular completo con gestión integral de siniestros',
+              'Seguro vehicular con gestión integral de siniestros (deducible máximo de 10 UF por evento)',
               'Mantenciones preventivas programadas (neumáticos, frenos, suspensión, revisión general)',
-              'Soporte MoveCar: mesa de ayuda, monitoreo GPS y resolución de incidencias',
+              'Soporte Movecar.pro: mesa de ayuda, monitoreo GPS y resolución de incidencias',
               'Liquidación semanal detallada con reporte de ingresos y descuentos',
             ],
           },
@@ -168,7 +170,13 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Puedo usar el auto en cualquier horario?',
         a: [
-          'El vehículo debe ser utilizado exclusivamente en el horario del plan contratado. El uso fuera del horario asignado constituye incumplimiento contractual y puede derivar en multas o término del contrato.',
+          'Depende de tu plan:',
+          {
+            list: [
+              'Planes AM y PM: debes usar el auto dentro del horario de tu turno. Si no tienes dupla (otro Mover en el turno contrario), puedes usarlo en cualquier horario, con un máximo de 12 horas al día.',
+              'Planes Full: uso exclusivo las 24 horas, sin turnos y sin tope de horas diarias.',
+            ],
+          },
         ],
       },
       {
@@ -180,13 +188,13 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿El kilometraje tiene límite?',
         a: [
-          'Puedes recorrer los kilómetros que necesites. El valor por km se cobra solo hasta el tope semanal de tu plan (1.100 AM y MoveElectric PM, 1.200 MoveGas PM, 1.400 Full Gas, 1.500 Full Electric). Solo se revisarán los casos que estén muy por sobre lo normal.',
+          'Puedes recorrer los kilómetros que necesites. El valor por km se cobra solo hasta el tope semanal de tu plan (1.100 AM y MoveElectric PM, 1.200 MoveGas PM, 1.400 Full Gas, 1.500 Full Electric). Si tu kilometraje semanal supera en más de 30% el promedio de la flota durante 4 semanas, te avisamos y tienes 2 semanas para regularizarlo.',
         ],
       },
       {
         q: '¿Puedo hacer viajes hacia o desde el aeropuerto?',
         a: [
-          'No, salvo autorización expresa de MoveCar. Mientras no esté operativo el Registro de la Ley N° 21.553, los viajes al aeropuerto tienen alto riesgo de fiscalización y retención del auto. Si el auto es retenido en uno de esos viajes, el arriendo sigue corriendo y los costos de multa, grúa, bodegaje y recuperación son de tu cargo.',
+          'No. Mientras no esté operativo el Registro de la Ley N° 21.553, no se opera en aeropuertos, porque hay alto riesgo de fiscalización y retención del auto. Si de todas formas el auto es retenido, el arriendo de los días de retención se descuenta en un 100% siempre que estés al día en tus pagos y colabores con la recuperación del vehículo. Los costos de multa, grúa y bodegaje siguen siendo de tu cargo.',
         ],
       },
     ],
@@ -198,20 +206,20 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Cuánto es la garantía y cómo se paga?',
         a: [
-          'La garantía es de $350.000. Las condiciones de pago se evalúan caso a caso.',
-          'Además, firmas un pagaré complementario por hasta 60 UF (90 UF en el plan Full Gas), que respalda las obligaciones del contrato. Solo se cobra si quedan deudas impagas 15 días después de tu Liquidación Final de Salida.',
+          'La garantía es de $350.000. Puedes pagarla al contado, o con un pie de $175.000 al recibir el auto más 3 cuotas semanales. Otras formas de pago se evalúan caso a caso.',
+          'Además, firmas un pagaré complementario por hasta 60 UF en los planes AM y PM, y por hasta 90 UF en ambos planes Full (Full Gas y Full Electric). Respalda las obligaciones del contrato y solo se cobra si quedan deudas impagas 15 días después de tu Liquidación Final de Salida.',
         ],
       },
       {
         q: '¿Me devuelven la garantía cuando termino el contrato?',
         a: [
-          'Sí. Al devolver el auto emitimos tu Liquidación Final de Salida y te devolvemos la garantía descontando lo que quede pendiente: multas, TAG, deducibles o daños. Si hay cargos que todavía no se pueden calcular, como multas que aún no llegan, retenemos solo el monto estimado de esos cargos y te devolvemos el resto cuando se conozcan.',
+          'Sí. Al devolver el auto emitimos tu Liquidación Final de Salida y te devolvemos la garantía por transferencia dentro de 30 días corridos desde esa liquidación, descontando lo que quede pendiente: multas, TAG, deducibles o daños. Si hay cargos que todavía no se pueden calcular, como multas que aún no llegan, retenemos solo el monto estimado de esos cargos, con su detalle, y te devolvemos el resto cuando se conozcan, con un máximo de 90 días.',
         ],
       },
       {
         q: '¿Cuándo y cómo recibo mi pago semanal?',
         a: [
-          'Cada semana MoveCar emite una liquidación detallada. Si el saldo es positivo (tus ingresos superan los descuentos), el depósito se realiza el jueves en tu cuenta bancaria. Si el saldo es negativo, tienes hasta el martes de la semana siguiente para regularizar el pago.',
+          'Cada semana Movecar.pro emite una liquidación detallada. Si el saldo es positivo (tus ingresos superan los descuentos), Movecar.pro emite la liquidación a más tardar el jueves, y la transferencia llega a tu cuenta bancaria dentro de 2 días hábiles. Si el saldo es negativo, tienes hasta el martes de la semana siguiente para regularizar el pago.',
         ],
       },
       {
@@ -234,7 +242,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Qué pasa si mis ingresos no alcanzan para cubrir el arriendo?',
         a: [
-          'Queda un saldo pendiente que debes pagar a más tardar el martes de la semana siguiente. La garantía no se usa para cubrir déficits mientras el contrato está vigente: se liquida solo al término. Si acumulas 4 semanas con saldo pendiente, seguidas o no, o $350.000 de deuda, es incumplimiento grave y puede terminar el contrato.',
+          'Queda un saldo pendiente que debes pagar a más tardar el martes de la semana siguiente. La garantía no se usa para cubrir déficits mientras el contrato está vigente: se liquida solo al término. Si acumulas 3 semanas de atraso, seguidas o no, o $350.000 de deuda, es incumplimiento grave y puede terminar el contrato.',
         ],
       },
       {
@@ -243,10 +251,11 @@ export const faqCategories: FaqCategory[] = [
           'Cuando haces muchos viajes en efectivo, recibes el dinero directo del pasajero en el momento. Sin embargo, Uber descuenta su comisión (tasa de servicio) de tus ingresos digitales. Si en una semana cobraste más en efectivo que lo que Uber te debe transferir, puede quedar un saldo pendiente con Uber — es decir, Uber ya no te deposita nada y tú "les debes" la comisión de esos viajes en efectivo.',
           {
             list: [
-              'MoveCar recibe la información de tus ingresos desde Uber al cierre de cada semana',
-              'Si hay un saldo pendiente con Uber, este se refleja como deuda en tu liquidación MoveCar',
+              'Movecar.pro recibe la información de tus ingresos desde Uber al cierre de cada semana',
+              'Si hay un saldo pendiente con Uber, este se refleja como deuda en tu liquidación Movecar.pro',
               'Ese monto se suma a tu liquidación y debes pagarlo a más tardar el martes de la semana siguiente.',
               'Para evitarlo: intenta mantener un equilibrio entre viajes en efectivo y viajes con tarjeta cada semana',
+              'Si quedas en déficit, Movecar.pro puede limitar temporalmente que recibas viajes pagados en efectivo hasta que regularices tu saldo',
             ],
           },
         ],
@@ -254,13 +263,13 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Puedo objetar una liquidación si no estoy de acuerdo?',
         a: [
-          'Sí. Tienes 5 días corridos desde que recibes la liquidación para objetarla por escrito al correo oficial de MoveCar. Transcurrido ese plazo sin objeción fundada, la liquidación se entiende aceptada.',
+          'Sí. Tienes 5 días corridos desde que recibes la liquidación para objetarla por escrito desde la App Movecar o al correo soporte@movecar.pro. Transcurrido ese plazo sin objeción fundada, la liquidación se entiende aceptada.',
         ],
       },
       {
         q: '¿Se cobra alguna cuota de inscripción?',
         a: [
-          'No. MoveCar no cobra cuota de inscripción. Entras sin poner plata de tu bolsillo — solo la garantía, cuyas condiciones de pago se evalúan caso a caso.',
+          'No. Movecar.pro no cobra cuota de inscripción. Lo único que pagas para entrar es la garantía de $350.000, que puedes pagar al contado o con un pie de $175.000 al recibir el auto más 3 cuotas semanales.',
         ],
       },
     ],
@@ -272,7 +281,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Qué tipo de vehículo me asignan?',
         a: [
-          'MoveCar entrega vehículos modernos, habilitados y configurados para operar en Uber y otras apps desde el primer día. El modelo exacto se detalla en el Acta de Entrega-Recepción. En casos operativos o técnicos, MoveCar puede reemplazar el vehículo por uno de categoría equivalente o superior.',
+          'Movecar.pro entrega vehículos modernos, habilitados y configurados para operar en Uber y otras apps desde el primer día. El modelo exacto se detalla en el Acta de Entrega-Recepción. En casos operativos o técnicos, Movecar.pro puede reemplazar el vehículo por uno de categoría equivalente o superior.',
         ],
       },
       {
@@ -284,7 +293,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Qué hago si el auto tiene una falla mecánica?',
         a: [
-          'Debes reportarlo de inmediato al equipo de soporte de MoveCar a través del canal habilitado (WhatsApp o mesa de ayuda). MoveCar gestiona las mantenciones preventivas programadas. Fallas menores o imprevistos son gestionados por el equipo de soporte.',
+          'Debes reportarlo de inmediato al equipo de soporte de Movecar.pro a través del canal habilitado (WhatsApp o mesa de ayuda). Movecar.pro gestiona las mantenciones preventivas programadas. Fallas menores o imprevistos son gestionados por el equipo de soporte.',
         ],
       },
       {
@@ -296,7 +305,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Puedo llevar el auto fuera de Santiago?',
         a: [
-          'Sí, hasta 150 km. Si el viaje es por Uber, se cobra el valor por km de tu plan sobre los kilómetros de ida. Si es un viaje privado, se cobra el doble del valor por km, ida y vuelta, desde tu domicilio registrado. Para viajes sobre 150 km necesitas autorización previa de MoveCar.',
+          'Sí, hasta 150 km. Si el viaje es por Uber, se cobra el valor por km de tu plan sobre los kilómetros de ida. Si es un viaje privado, se cobra el doble del valor por km, ida y vuelta, desde tu domicilio registrado. Para viajes sobre 150 km necesitas autorización previa de Movecar.pro; superar ese límite sin autorización tiene una penalización de 5 UF y puede terminar el contrato.',
         ],
       },
     ],
@@ -308,19 +317,20 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿El auto tiene seguro?',
         a: [
-          'Sí. MoveCar contrata y gestiona una póliza de seguro vehicular que cubre los riesgos asociados al uso del vehículo, conforme a las condiciones y exclusiones de la aseguradora. El conductor no necesita contratar un seguro por su cuenta.',
+          'Sí. Movecar.pro contrata y gestiona una póliza de seguro vehicular que cubre los riesgos asociados al uso del vehículo, conforme a las condiciones y exclusiones de la aseguradora. El conductor no necesita contratar un seguro por su cuenta.',
         ],
       },
       {
         q: '¿Qué debo hacer si tengo un accidente?',
         a: [
-          'Debes informar a MoveCar de inmediato, apenas estés en condiciones, y además:',
+          'Debes informar a Movecar.pro a más tardar dentro de 2 horas desde el siniestro y, además:',
           {
             list: [
               'Registrar fotográficamente el evento',
               'Recopilar datos de terceros involucrados',
               'Obtener constancia policial si corresponde',
               'No abandonar el lugar del accidente',
+              'No contratar grúas por tu cuenta ni llegar a acuerdos con terceros: Movecar.pro coordina la gestión con la aseguradora',
             ],
           },
         ],
@@ -328,7 +338,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Cuánto tengo que pagar si choco el auto?',
         a: [
-          'Si la cobertura aplica, pagas un deducible de 10 UF por evento, como tope máximo. Si la reparación cuesta menos, pagas solo su costo. Puedes pagarlo en cuotas desde tus liquidaciones. Si el siniestro ocurre en una situación excluida (alcohol, fuga, uso no autorizado), respondes por el 100% de los daños.',
+          'Si la cobertura aplica, pagas un deducible de 10 UF por evento, como tope máximo. Si la reparación cuesta menos, pagas solo su costo. Puedes pagarlo en cuotas semanales de $100.000. Si el siniestro ocurre en una situación excluida (alcohol, fuga, uso no autorizado), respondes por el 100% de los daños.',
         ],
       },
       {
@@ -354,7 +364,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Puedo comprar el auto que arriendo?',
         a: [
-          'Sí. MoveCar tiene una opción de compra para conductores comprometidos con la continuidad:',
+          'Sí. Movecar.pro tiene una opción de compra para conductores comprometidos con la continuidad:',
           {
             list: [
               'A las 208 semanas continuas: puedes comprar el vehículo a un valor preferente definido en tu contrato',
@@ -366,31 +376,31 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Qué pasa con las semanas acumuladas si tengo un siniestro?',
         a: [
-          'Depende de la responsabilidad: si el siniestro es imputable al conductor pero no constituye incumplimiento grave, el conteo de semanas se reinicia desde cero. Si el siniestro no es imputable al conductor, el conteo continúa sin alteraciones.',
+          'Depende de la responsabilidad. Si el siniestro no es imputable a ti, el conteo de semanas continúa sin alteraciones. Si se trata de un siniestro grave o pérdida total imputable a ti, puedes perder la opción de compra o el conteo de semanas puede reiniciarse.',
         ],
       },
       {
-        q: '¿Pierdo la opción de compra si tengo un incumplimiento grave?',
+        q: '¿Puedo perder la opción de compra si tengo un incumplimiento grave?',
         a: [
-          'Sí. Un incumplimiento grave (subarriendo, manipulación de telemetría, uso no autorizado, entre otros) hace perder definitivamente el derecho a ejercer la opción de compra.',
+          'Puede ocurrir. Un incumplimiento grave (subarriendo, manipulación de telemetría, uso no autorizado, entre otros) puede hacerte perder la opción de compra y las semanas acumuladas, según lo establece tu contrato.',
         ],
       },
       {
         q: '¿Tengo que comprar el mismo auto que manejé?',
         a: [
-          'Sí, la opción de compra aplica sobre el vehículo asignado durante el período de arriendo. El proceso de pago puede ser gestionado por MOVECOLLECT SpA conforme al contrato de mandato.',
+          'No necesariamente. La opción de compra puede recaer sobre el auto que manejas u otro de la flota disponible para la venta; acumular semanas no da derecho a un vehículo específico. A las 208 semanas, el valor de compra (VFMA) se te informa por escrito con 30 días de anticipación. El proceso de pago puede ser gestionado por MOVECOLLECT SpA conforme al contrato de mandato.',
         ],
       },
     ],
   },
   {
     n: 8,
-    title: 'App MoveCar',
+    title: 'App Movecar',
     items: [
       {
-        q: '¿Qué es la app MoveCar?',
+        q: '¿Qué es la App Movecar?',
         a: [
-          'Es la app exclusiva para conductores MoveCar. Te acompaña en cada turno con información práctica sobre tus ingresos, el estado de tu liquidación, el rendimiento del vehículo y tu progreso hacia la opción de compra del auto.',
+          'Es la app exclusiva para conductores Movecar.pro. Te acompaña en cada turno con información práctica sobre tus ingresos, el estado de tu liquidación, el rendimiento del vehículo y tu progreso hacia la opción de compra del auto.',
         ],
       },
       {
@@ -410,7 +420,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Cuándo está disponible la app?',
         a: [
-          'Ya está disponible. Te enviaremos el link directo de descarga en tu proceso de ingreso. Próximamente descargable desde App Store o Google Play.',
+          'Te enviaremos el link directo de descarga de la App Movecar durante tu proceso de ingreso, en tu onboarding.',
         ],
       },
     ],
@@ -420,21 +430,21 @@ export const faqCategories: FaqCategory[] = [
     title: 'Soporte y contacto',
     items: [
       {
-        q: '¿Cómo me contacto con MoveCar si tengo un problema?',
+        q: '¿Cómo me contacto con Movecar.pro si tengo un problema?',
         a: [
-          'MoveCar cuenta con un equipo de soporte disponible a través de mesa de ayuda y WhatsApp. Para siniestros o urgencias, debes avisar de inmediato.',
+          'Movecar.pro cuenta con un equipo de soporte disponible a través de WhatsApp, la App Movecar y el correo soporte@movecar.pro. Para siniestros o urgencias, debes avisar dentro de 2 horas.',
         ],
       },
       {
-        q: '¿MoveCar tiene equipo disponible todos los días?',
+        q: '¿Movecar.pro tiene equipo disponible todos los días?',
         a: [
-          'Sí. El soporte MoveCar está disponible 24/7 para incidencias operacionales, monitoreo de flota y resolución de problemas durante tu turno.',
+          'Las emergencias se atienden las 24 horas, los 7 días de la semana. El soporte general funciona en el horario publicado por Movecar.pro.',
         ],
       },
       {
         q: '¿Qué pasa si pierdo mi cuenta de Uber?',
         a: [
-          'La cuenta de Uber Driver activa es un requisito esencial del contrato. Si tu cuenta se suspende o inhabilita y no se regulariza, MoveCar puede suspender la operación del vehículo o poner término al contrato.',
+          'La cuenta de Uber Driver activa es un requisito esencial del contrato. Si tu cuenta se suspende o inhabilita, debes avisar a Movecar.pro dentro de 2 horas y tienes 48 horas para regularizarla. Si la suspensión no es culpa tuya y no usas el auto, no pagas arriendo durante ese período (hasta 1 semana). Si no se regulariza, Movecar.pro puede suspender la operación del vehículo o poner término al contrato.',
         ],
       },
     ],
@@ -444,9 +454,9 @@ export const faqCategories: FaqCategory[] = [
     title: 'Privacidad y datos',
     items: [
       {
-        q: '¿Qué datos recopila MoveCar sobre mí?',
+        q: '¿Qué datos recopila Movecar.pro sobre mí?',
         a: [
-          'MoveCar trata datos de identificación personal, contacto, habilitación legal (licencia, antecedentes), datos económicos y financieros, datos operacionales del vehículo y datos de telemetría (ubicación, velocidad, kilometraje). Todo conforme a la Política de Privacidad y la Ley N° 19.628 y la Ley N° 21.719, que entra en vigencia en diciembre de 2026.',
+          'Movecar.pro trata datos de identificación personal, contacto, habilitación legal (licencia, antecedentes), datos económicos y financieros, datos operacionales del vehículo y datos de telemetría (ubicación, velocidad, kilometraje). Todo conforme a la Política de Privacidad y la Ley N° 19.628 y la Ley N° 21.719, que entra en vigencia en diciembre de 2026.',
         ],
       },
       {
@@ -458,7 +468,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Puedo pedir que borren mis datos?',
         a: [
-          'Sí. Tienes derecho a solicitar acceso, rectificación, supresión, oposición y portabilidad de tus datos (derechos PROSA conforme a la Ley N° 21.719, que entra en vigencia en diciembre de 2026). Puedes ejercerlos escribiendo a los canales oficiales de MoveCar.',
+          'Sí. Tienes derecho a solicitar acceso, rectificación, supresión, oposición, portabilidad y bloqueo temporal de tus datos, conforme a la Ley N° 21.719, que entra en vigencia en diciembre de 2026. Puedes ejercerlos escribiendo a privacidad@movecar.pro.',
         ],
       },
     ],

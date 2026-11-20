@@ -15,11 +15,13 @@ interface Props {
   title?: string;
   description?: string;
   active?: string; // link activo en el navbar
+  image?: string; // ruta (desde /) de la imagen og:image de la página
 }
 const {
   title = SITE.defaultTitle,
   description = SITE.defaultDescription,
   active = 'Inicio',
+  image = SITE.ogImage,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
@@ -66,8 +68,9 @@ const canonical = new URL(Astro.url.pathname, SITE.url).href;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={new URL(SITE.ogImage, SITE.url).href} />
+    <meta property="og:image" content={new URL(image, SITE.url).href} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={new URL(image, SITE.url).href} />
 
     {/* Webfonts de marca — Playfair Display + Inter (Google Fonts). */}
     <link rel="preconnect" href="https://fonts.googleapis.com" />

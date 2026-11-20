@@ -15,7 +15,12 @@ import FinalCTA from '@components/sections/FinalCTA.astro';
 import { about } from '@lib/content';
 ---
 
-<BaseLayout title="Nosotros — MoveCar Pro" description={about.header.subtitle} active="Nosotros">
+<BaseLayout
+  title="Nosotros — Movecar.pro"
+  description={about.header.subtitle}
+  active="Nosotros"
+  image="/assets/images/vehicles/flota.webp"
+>
   <main>
     <NosotrosHero />
     <Equipo />

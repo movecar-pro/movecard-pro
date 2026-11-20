@@ -1,0 +1,16 @@
+---
+/** /terminos-y-condiciones — Términos y Condiciones con URL propia (QA C8). */
+import BaseLayout from '@layouts/BaseLayout.astro';
+import LegalDocument from '@components/sections/LegalDocument.astro';
+import { legalDocs } from '@lib/content';
+---
+
+<BaseLayout
+  title="Términos y Condiciones — Movecar.pro"
+  description="Términos y Condiciones de Servicio de Movecar.pro (MOVERENT SpA y MOVECOLLECT SpA)."
+  active=""
+>
+  <main>
+    <LegalDocument doc={legalDocs.terms} />
+  </main>
+</BaseLayout>

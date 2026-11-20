@@ -41,17 +41,21 @@ export const hero = {
   titleHighlight: '$300.000',
   titleRest: 'líquidos a la semana. Sin auto propio.',
   subtitle: 'En una gran semana, nuestros mejores conductores han llegado a $450.000.',
+  // P2: las cifras de ingreso son referenciales (base de cálculo por confirmar con Finanzas).
+  note: 'Cifras referenciales, sin garantía de ingresos.',
   ctaPrimary: 'Quiero postular',
   ctaSecondary: 'Cómo funciona',
-  bullets: ['Pago Inicial Flexible', 'Monitoreo de ingresos online', 'Soporte 24/7'],
+  bullets: ['Sin cuota de inscripción', 'Monitoreo de ingresos online', 'Emergencias 24/7'],
   image: { src: 'vehicles/vehicle-coolray.png', alt: 'Vehículo eléctrico Movecar.pro' },
 };
 
 export const trustStats = [
   { value: '$300.000', label: 'Promedio líquido semanal' },
-  { value: '0.1 año', label: 'Antigüedad flota promedio' },
-  { value: '24/7', label: 'Soporte' },
+  { value: 'Flota 2026', label: 'Vehículos nuevos' },
+  { value: '24/7', label: 'Emergencias' },
 ];
+// P2: nota bajo las stats — las cifras de ingreso no son una garantía.
+export const trustNote = 'Cifras referenciales, sin garantía de ingresos.';
 
 export const ventajas = {
   eyebrow: 'Ventajas de Movecar.pro',
@@ -90,11 +94,19 @@ export const pasos = {
   body: 'Desde la inscripción hasta la entrega, hacemos un proceso simple para que empieces a generar ingresos rápido.',
   cta: 'Comenzar ahora',
   steps: [
-    { day: 'Día 1', title: 'Postula', body: 'Completa tus datos y la encuesta de perfil.' },
-    { day: 'Día 1–2', title: 'Evaluación', body: 'Revisamos tus documentos y antecedentes.' },
-    { day: 'Día 2–3', title: 'Entrevista', body: 'Nos conocemos y resolvemos tus dudas.' },
-    { day: 'Día 3–4', title: 'Onboarding', body: 'Firmas el contrato y te capacitamos en la app.' },
-    { day: 'Día 4', title: 'Entrega', body: 'Recibes tu auto y empiezas a generar.' },
+    { day: 'Paso 1', title: 'Postula', body: 'Completa tus datos y la encuesta de perfil.' },
+    { day: 'Paso 2', title: 'Evaluación', body: 'Revisamos tus documentos y antecedentes.' },
+    { day: 'Paso 3', title: 'Entrevista', body: 'Nos conocemos y resolvemos tus dudas.' },
+    {
+      day: 'Paso 4',
+      title: 'Onboarding',
+      body: 'En 45 minutos firmas el contrato y te capacitamos en la App Movecar.',
+    },
+    {
+      day: 'Paso 5',
+      title: 'Entrega',
+      body: 'Si quedas aprobado, esperas tu auto en lista hasta que haya uno disponible. La entrega es 48–72 h después del onboarding.',
+    },
   ],
 };
 
@@ -103,7 +115,7 @@ export const testimonios = {
   title: 'Conductores Felices',
   body: 'No lo decimos nosotros, lo dicen ellos.',
   // Etiqueta visible bajo el título: los testimonios son ilustrativos.
-  label: 'Casos ilustrativos',
+  label: 'Casos ilustrativos · cifras referenciales, sin garantía de ingresos',
   // 9 testimonios — carrusel: 3 por pasada en desktop, 1 a 1 en móvil.
   items: [
     {
@@ -184,13 +196,13 @@ export const testimonios = {
 export const fortalezas = {
   eyebrow: 'Súbete al futuro y al compromiso con el planeta',
   title: 'Fortalezas de Nuestro Modelo',
-  carImage: { src: 'vehicles/top-view.webp', alt: 'Vista superior del modelo Movecar.pro' },
+  carImage: { src: 'vehicles/top-view.webp', alt: 'Vista superior de un auto de la flota Movecar.pro con las ventajas incluidas en el plan' },
   items: [
-    { icon: 'fa-bolt', title: 'Bono de Carga', body: 'Bono de $100.000 al mes por conductor para carga eléctrica o bencina, en todos los planes.' },
+    // C7: el "Bono de Carga" ($100.000/mes) se retiró hasta que Finanzas/Legal publiquen bases y vigencia.
     {
       icon: 'fa-shield-halved',
       title: 'Seguro',
-      body: 'Seguro con cobertura completa y deducible máximo de 10 UF por evento.',
+      body: 'Seguro con gestión de siniestros y deducible máximo de 10 UF por evento.',
     },
     {
       icon: 'fa-charging-station',
@@ -226,26 +238,26 @@ export const ventajasMovecar = {
     },
     {
       icon: 'fa-leaf',
-      title: 'Planes de arriendo desde 1,9 UF',
-      body: 'Elige entre nuestros planes desde 1,9 UF y adquiere beneficios exclusivos para conductores.',
+      title: 'Planes de arriendo desde 1,9 UF + km',
+      body: 'Elige entre nuestros planes: canon semanal desde 1,9 UF más el valor por km hasta el tope de tu plan, con las ventajas de cada uno.',
       bullets: [],
     },
     {
       icon: 'fa-headset',
-      title: 'App MoveCar, asistente y datos en tiempo real',
-      body: 'Monitorea tus ingresos, costos y desempeño en tiempo real, además de contar con soporte 24/7.',
+      title: 'App Movecar, asistente y datos en tiempo real',
+      body: 'Monitorea tus ingresos, costos y la operación de tu vehículo en tiempo real, con emergencias atendidas 24/7.',
       bullets: [],
     },
     {
       icon: 'fa-hand-holding-dollar',
-      title: 'Garantía flexible',
-      body: 'Condiciones de pago de la garantía caso a caso.',
+      title: 'Garantía de $350.000 en cuotas',
+      body: 'Paga la garantía al contado, o con un pie de $175.000 al recibir el auto más 3 cuotas semanales.',
       bullets: [],
     },
     {
       icon: 'fa-wallet',
       title: 'Elige tu turno',
-      body: 'Trabaja en turno AM (06:00 a 18:00) o PM (18:00 a 06:00), en auto eléctrico o a combustión.',
+      body: 'Arrienda en turno AM (06:00 a 18:00) o PM (18:00 a 06:00), en auto eléctrico o a combustión.',
       bullets: [],
     },
   ],
@@ -253,12 +265,13 @@ export const ventajasMovecar = {
 
 export const appPromo = {
   title: 'App Movecar',
-  body: 'La única plataforma donde podrás revisar tus ingresos y gastos en línea junto con DATA-IA, con los datos para optimizar tus rutas, porque datos claros conservan la amistad.',
+  body: 'La única plataforma donde podrás revisar tus ingresos y gastos en línea junto con DATA-IA, con los datos para optimizar tus rutas y una liquidación semanal transparente: ves cada ingreso y cada descuento.',
   downloadLabel: 'Descarga tu app segura',
   // Aún sin links de tienda: se informa en lugar del botón "Descargar APP".
   note: 'Te enviamos el link de descarga de la app Movecar en tu proceso de ingreso.',
-  compatibleLabel: 'Próximamente \n(Descárgala con el link directo \nque te enviamos en tu proceso de ingreso)',
-  stores: ['Apple', 'Android'],
+  // T3: sin badges ni "Próximamente" mientras no haya links reales de tienda.
+  compatibleLabel: 'Se entrega en tu onboarding \n(te enviamos el link directo de descarga)',
+  stores: [] as string[],
   // Pantallas de la app: coloca en public/assets/images/app/app-earnings.webp
   image: { src: 'app/app-earnings.webp', alt: 'App Movecar — pantalla de ingresos' },
 };
@@ -266,7 +279,7 @@ export const appPromo = {
 export const finalCta = {
   eyebrow: 'Cupos limitados',
   title: 'Empieza a generar ingresos esta semana',
-  body: 'Incorpórate a MoveCar.pro y maximiza tus ingresos con la mejor plataforma y flota del mercado. Obtén las mejores condiciones de arriendo pensadas en ti.',
+  body: 'Incorpórate a Movecar.pro y maximiza tus ingresos con la mejor plataforma y flota del mercado. Obtén las mejores condiciones de arriendo pensadas en ti.',
   cta: 'Quiero ganar más',
   bullets: ['Datos seguros', 'Sin spam', 'Sin cuota de inscripción'],
 };
@@ -279,7 +292,7 @@ export const footer = {
       links: [
         { label: 'Cómo funciona', href: '/como-funciona' },
         { label: 'Flota', href: '/como-funciona#flota' },
-        { label: 'Precios', href: '/precios' },
+        { label: 'Precios / Planes', href: '/precios' },
       ],
     },
     {
@@ -308,10 +321,10 @@ export const footer = {
     { label: 'Instagram', href: 'https://www.instagram.com/movecar.pro/', icon: 'fa-instagram' },
     { label: 'Facebook', href: 'https://www.facebook.com/movecar.pro/', icon: 'fa-facebook-f' },
   ],
-  // Links legales: abren modales (no navegan). 'modal' = clave del documento.
+  // Links legales: páginas con URL propia (QA C8).
   legal: [
-    { label: 'Términos y condiciones', modal: 'terms' as const },
-    { label: 'Política de Privacidad', modal: 'privacy' as const },
+    { label: 'Términos y condiciones', href: '/terminos-y-condiciones' },
+    { label: 'Política de Privacidad', href: '/politica-de-privacidad' },
   ],
 };
 
@@ -1200,7 +1213,7 @@ export const about = {
     titleHighlight: 'oportunidades.',
     titleRest: 'No solo movilidad',
     paragraphs: [
-      'Detrás de MoveCar.pro hay un equipo que ha participado en la creación y escalamiento de compañías que han impactado a millones de personas en Latinoamérica.',
+      'Detrás de Movecar.pro hay un equipo que ha participado en la creación y escalamiento de compañías que han impactado a millones de personas en Latinoamérica.',
       'Hoy ponemos esa experiencia al servicio de una nueva generación de conductores, combinando tecnología, analítica avanzada y una obsesión permanente por generar valor que se ve.',
     ],
     cta: 'Quiero postular',
@@ -1219,15 +1232,15 @@ export const about = {
       },
       {
         kind: 'p',
-        text: 'Por eso creamos MoveCar.pro: una plataforma pensada para ayudar a miles de conductores a trabajar mejor, ganar más y preocuparse menos de todo lo que ocurre fuera del volante.',
+        text: 'Por eso creamos Movecar.pro: una plataforma pensada para ayudar a miles de conductores a generar ingresos y preocuparse menos de todo lo que ocurre fuera del volante.',
       },
-      { kind: 'h', text: 'Todo lo que necesitas para trabajar' },
+      { kind: 'h', text: 'Todo lo que necesitas para generar ingresos' },
       {
         kind: 'p',
         text: 'Un vehículo es solo el comienzo.',
       },{
         kind: 'p',
-        text: 'MoveCar reúne tecnología, soporte, beneficios, analítica y servicios en un solo lugar, acompañando al conductor durante toda su operación para que pueda enfocarse en lo que realmente importa.',
+        text: 'Movecar.pro reúne tecnología, soporte, ventajas del plan, analítica y servicios en un solo lugar, acompañando al conductor durante toda la operación de su vehículo para que pueda enfocarse en lo que realmente importa.',
       },
     ],
     rightCol: [
@@ -1238,7 +1251,7 @@ export const about = {
       },
       {
         kind: 'p',
-        text: 'MoveCar utiliza inteligencia artificial para convertir esos datos en recomendaciones prácticas que ayudan a mejorar la operación, optimizar el tiempo y aumentar la rentabilidad de cada jornada.',
+        text: 'Movecar.pro utiliza inteligencia artificial para convertir esos datos en recomendaciones prácticas que ayudan a mejorar la operación del vehículo, optimizar el tiempo y aumentar la rentabilidad de cada turno.',
       },
       { kind: 'h', text: 'Construimos para quienes mueven las ciudades' },
       {
@@ -1247,7 +1260,7 @@ export const about = {
       },
       {
         kind: 'p',
-        text: 'Nuestra misión es simple: dignificar el trabajo del conductor profesional mediante tecnología, excelencia operacional y una obsesión permanente por crear valor.',
+        text: 'Nuestra misión es simple: acompañar al conductor profesional con tecnología, excelencia operacional y una obsesión permanente por crear valor.',
       },
     ],
     image: { src: 'vehicles/flota.webp', alt: 'Flota Movecar.pro en estación de carga' },
@@ -1260,14 +1273,14 @@ export const about = {
     highlights: [
       'Vehículos 100% eléctricos de alta eficiencia',
       'Todo incluido: seguro, mantención y carga',
-      'Soporte humano 24/7 y app de monitoreo',
+      'Emergencias 24/7, soporte en horario publicado y app de monitoreo',
     ],
   },
   stats: [
     { value: '+1.200', label: 'Conductores activos' },
     { value: '98%', label: 'Satisfacción' },
     { value: '3', label: 'Ciudades en Chile' },
-    { value: '24/7', label: 'Soporte' },
+    { value: '24/7', label: 'Emergencias' },
   ],
   valores: {
     eyebrow: 'Nuestros valores',
@@ -1275,10 +1288,10 @@ export const about = {
     items: [
       { icon: 'fa-hand-holding-dollar', title: 'Transparencia', body: 'Cuentas claras, sin letra chica. Sabes exactamente cuánto generas y cuánto gastas.' },
       { icon: 'fa-leaf', title: 'Compromiso eco', body: 'Cada vehículo eléctrico es un paso hacia un transporte más limpio para todos.' },
-      { icon: 'fa-people-group', title: 'Comunidad', body: 'Nuestros conductores son el centro: los escuchamos y crecemos con ellos.' },
+      { icon: 'fa-people-group', title: 'Cercanía con los Movers', body: 'Nuestros Movers son el centro: los escuchamos y mejoramos el servicio con ellos.' },
       { icon: 'fa-headset', title: 'Cercanía', body: 'Soporte humano y rápido cuando lo necesitas, no un bot que te deja esperando.' },
-      { icon: 'fa-shield-halved', title: 'Respaldo', body: 'Seguro con cobertura completa y auto de reemplazo (según disponibilidad).' },
-      { icon: 'fa-rocket', title: 'Simpleza', body: 'Del registro a la entrega en días, 100% online y sin trámites engorrosos.' },
+      { icon: 'fa-shield-halved', title: 'Respaldo', body: 'Seguro con gestión de siniestros y auto de reemplazo (según póliza y disponibilidad).' },
+      { icon: 'fa-rocket', title: 'Simpleza', body: 'Postulación 100% online, con un proceso claro de principio a fin.' },
     ],
   },
 };
@@ -1289,9 +1302,9 @@ export const about = {
 export const comoFunciona = {
   header: {
     eyebrow: 'Cómo funciona',
-    title: 'De la postulación a la calle en 4 días',
+    title: 'De la postulación a la calle, paso a paso',
     subtitle:
-      'Un proceso simple, online y sin costos de entrada. Te acompañamos en cada paso hasta que recibes tu vehículo y empiezas a generar.',
+      'Un proceso simple y online, sin cuota de inscripción. Te acompañamos en cada paso hasta que recibes tu vehículo y empiezas a generar.',
   },
   // Hero de la página (foto de conductor + streaks).
   hero: {
@@ -1300,7 +1313,7 @@ export const comoFunciona = {
       'Movecar.pro combina tecnología, soporte humano y una flota preparada para que puedas enfocarte en tus ingresos.',
     ctaPrimary: 'Quiero postular',
     ctaSecondary: 'Cómo funciona',
-    bullets: ['Pago Inicial Flexible', 'Monitoreo de ingresos online', 'Soporte 24/7'],
+    bullets: ['Sin cuota de inscripción', 'Monitoreo de ingresos online', 'Emergencias 24/7'],
     image: { src: 'lifestyle/driver-wheel.png', alt: 'Conductor Movecar.pro al volante' },
   },
   // Stepper horizontal "Cómo Funciona".
@@ -1315,11 +1328,11 @@ export const comoFunciona = {
         title: 'Calcula cuánto puedes generar por semana',
         items: [
           'Simula tus ingresos según tus horas de trabajo y el tipo de auto que elijas con nuestra calculadora.',
-          'Datos reales de conductores activos en MoveCar: decides con datos transparentes, no con promesas.',
+          'Datos reales de conductores activos en Movecar.pro: decides con datos transparentes, no con promesas.',
         ],
       },
       {
-        label: ' Encuentra Tu vehículo Ideal',
+        label: 'Encuentra tu vehículo ideal',
         title: 'Compara y elige el plan que mejor se adapta a ti',
         items: [
           'Revisa nuestros modelos eléctricos y bencineros: calcula autonomía, consumo y equipamiento.',
@@ -1331,15 +1344,15 @@ export const comoFunciona = {
         title: 'Cero sorpresas. \nCero letra chica',
         items: [
           'Sabrás exactamente cuánto pagas y qué incluye tu plan antes de firmar cualquier contrato.',
-          'Revisa números cuando quieras: costos y liquidaciones disponibles siempre en App MoveCar.',
+          'Revisa números cuando quieras: costos y liquidaciones disponibles siempre en App Movecar.',
         ],
       },
       {
-        label: 'Crece Con MoveCar',
+        label: 'Crece con Movecar.pro',
         title: 'Manejas y cobras. \nNos encargamos del resto',
         items: [
-          'Seguros, mantenciones periódicas, permisos y soporte operativo van 100% por nuestra cuenta para que nada detenga tus turnos.',
-          'Usa las herramientas de App MoveCar para multiplicar tus ingresos.',
+          'Seguro, mantenciones periódicas, permisos y soporte operativo van por nuestra cuenta para que nada detenga tus turnos.',
+          'Usa las herramientas de App Movecar para multiplicar tus ingresos.',
         ],
       },
     ],
@@ -1350,11 +1363,12 @@ export const comoFunciona = {
     {
       title: '¿Necesito tener auto propio?',
       subtitle: 'Requisitos',
-      content: 'No. Movecar.pro te entrega el vehículo eléctrico con seguro, mantención y carga incluidos.',
+      content: 'No. Movecar.pro te arrienda el vehículo (eléctrico o a combustión) con seguro y mantención incluidos en el canon semanal.',
     },
     {
       title: '¿Qué necesito para postular?',
-      content: 'Licencia de conducir vigente clase B, antecedentes al día y ganas de generar ingresos. El resto lo vemos en la entrevista.',
+      content:
+        'Tener entre 23 y 65 años (entre 66 y 70 se evalúa con entrevista), licencia de conducir clase B vigente con al menos 3 años de antigüedad, cédula de identidad, certificado de antecedentes y hoja de vida del conductor al día, y una cuenta de Uber Driver activa. El detalle está en las Preguntas Frecuentes de la página de Precios.',
     },
     {
       title: '¿Cuánto puedo ganar?',
@@ -1362,11 +1376,11 @@ export const comoFunciona = {
     },
     {
       title: '¿Qué pasa si el auto falla?',
-      content: 'Te entregamos un vehículo de reemplazo en menos de 24 horas para que no dejes de generar ingresos.',
+      content: 'Te entregamos un vehículo de reemplazo según póliza y disponibilidad. Si queda en taller y no hay reemplazo, no pagas arriendo esos días.',
     },
     {
       title: '¿Hay costos iniciales?',
-      content: 'No hay pagos iniciales ni trámites con costo. El plan es semanal y todo está incluido.',
+      content: 'No hay cuota de inscripción. Solo pagas la garantía de $350.000, al contado o con un pie de $175.000 al recibir el auto más 3 cuotas semanales. El plan es semanal y el precio incluye seguro, mantención y soporte.',
     },
   ],
 };
@@ -1397,13 +1411,12 @@ export const pricing = {
           price: '2,79',
           period: 'UF/semanal',
           features: [
-            'Sólo 0,0029 UF por km recorrido (aprox. $120)',
+            'Sólo 0,0029 UF por km recorrido',
             'Pagas km solo hasta 1.100 km a la semana',
             'Turno: 06:00 a 18:00',
-            'Bono $100.000 al mes para carga',
             'Seguro – 10 UF deducible por evento',
             'Auto de reemplazo según disponibilidad',
-            'App Movecar.Pro, con monitoreo de ingresos, \nviajes, costos y ranking',
+            'App Movecar, con monitoreo de ingresos, \nviajes, costos y ranking',
             'Opción de compra desde las 208 semanas; a $100 desde las 260',
           ],
           cta: 'Contratar',
@@ -1417,13 +1430,12 @@ export const pricing = {
           price: '3,49',
           period: 'UF/semanal',
           features: [
-            'Sólo 0,00309 UF por km recorrido (aprox. $128)',
+            'Sólo 0,00309 UF por km recorrido',
             'Pagas km solo hasta 1.100 km a la semana',
             'Turno: 18:00 a 06:00',
-            'Bono $100.000 al mes para carga',
             'Seguro – 10 UF deducible por evento',
             'Auto de reemplazo según disponibilidad',
-            'App MoveCar.Pro, con monitoreo de ingresos, \nviajes, costos y ranking',
+            'App Movecar, con monitoreo de ingresos, \nviajes, costos y ranking',
             'Opción de compra desde las 208 semanas; a $100 desde las 260',
           ],
           cta: 'Contratar',
@@ -1437,13 +1449,12 @@ export const pricing = {
           price: '5,95',
           period: 'UF/semanal',
           features: [
-            'Sólo 0,00389 UF por km recorrido (aprox. $161)',
+            'Sólo 0,00389 UF por km recorrido',
             'Pagas km solo hasta 1.500 km a la semana',
             'Uso exclusivo del auto, 24 horas, sin turnos',
-            'Bono $100.000 al mes para carga',
             'Seguro – 10 UF deducible por evento',
             'Auto de reemplazo según disponibilidad',
-            'App MoveCar.Pro, con monitoreo de ingresos, \nviajes, costos y ranking',
+            'App Movecar, con monitoreo de ingresos, \nviajes, costos y ranking',
             'Opción de compra desde las 208 semanas; a $100 desde las 260',
           ],
           cta: 'Contratar',
@@ -1463,13 +1474,12 @@ export const pricing = {
           price: '1,9',
           period: 'UF/semanal',
           features: [
-            'Sólo 0,0028 UF por km recorrido (aprox. $115)',
+            'Sólo 0,0028 UF por km recorrido',
             'Pagas km solo hasta 1.100 km a la semana',
             'Turno: 06:00 a 18:00',
-            'Bono $100.000 al mes para bencina',
             'Seguro – 10 UF deducible por evento',
             'Auto de reemplazo según disponibilidad',
-            'App MoveCar.Pro, con monitoreo de ingresos, \nviajes, costos y ranking',
+            'App Movecar, con monitoreo de ingresos, \nviajes, costos y ranking',
             'Sin depender de carga eléctrica',
             'Opción de compra desde las 208 semanas; a $100 desde las 260',
           ],
@@ -1484,13 +1494,12 @@ export const pricing = {
           price: '2,9',
           period: 'UF/semanal',
           features: [
-            'Sólo 0,0029 UF por km recorrido (aprox. $119)',
+            'Sólo 0,0029 UF por km recorrido',
             'Pagas km solo hasta 1.200 km a la semana',
             'Turno: 18:00 a 06:00',
-            'Bono $100.000 al mes para bencina',
             'Seguro – 10 UF deducible por evento',
             'Auto de reemplazo según disponibilidad',
-            'App MoveCar.Pro, con monitoreo de ingresos, \nviajes, costos y ranking',
+            'App Movecar, con monitoreo de ingresos, \nviajes, costos y ranking',
             'Mayor potencial de ingresos',
             'Opción de compra desde las 208 semanas; a $100 desde las 260',
           ],
@@ -1504,13 +1513,12 @@ export const pricing = {
           price: '4,9',
           period: 'UF/semanal',
           features: [
-            'Sólo 0,0033 UF por km recorrido (aprox. $135)',
+            'Sólo 0,0033 UF por km recorrido',
             'Pagas km solo hasta 1.400 km a la semana',
             'Uso exclusivo del auto, 24 horas, sin turnos',
-            'Bono $100.000 al mes para bencina',
             'Seguro – 10 UF deducible por evento',
             'Auto de reemplazo según disponibilidad',
-            'App MoveCar.Pro, con monitoreo de ingresos,viajes, costos y ranking',
+            'App Movecar, con monitoreo de ingresos, viajes, costos y ranking',
             'Sin depender de carga eléctrica',
             'Opción de compra desde las 208 semanas; a $100 desde las 260'
           ],
@@ -1526,7 +1534,7 @@ export const pricing = {
     items: [
       { icon: 'fa-bolt', title: 'Rápido', body: 'Postulación 100% online y ágil: en pocos días estás generando.' },
       { icon: 'fa-receipt', title: 'Transparente', body: 'Cuentas claras, sin letra chica: todo en tu liquidación semanal.' },
-      { icon: 'fa-shield-halved', title: 'Seguro', body: 'Seguro y soporte 24/7 en cada turno.' },
+      { icon: 'fa-shield-halved', title: 'Seguro', body: 'Seguro con gestión de siniestros y emergencias atendidas 24/7.' },
     ],
   },
   // Tabla comparativa: MoveCar vs. competencia. Cada columna lleva una imagen
@@ -1538,7 +1546,7 @@ export const pricing = {
       'No todos los planes de arriendo son iguales. Movecar.pro combina tecnología, cobertura, flexibilidad y beneficios exclusivos para ayudarte a generar más ingresos con uno de los planes más completos del mercado.',
     rowHead: 'Beneficio',
     plans: [
-      { name: 'MoveCar', img: 'plan/plan-movecar.png', brand: true },
+      { name: 'Movecar.pro', img: 'plan/plan-movecar.png', brand: true },
       { name: 'Competidor 1', img: 'plan/plan1.png' },
       { name: 'Competidor 2', img: 'plan/plan2.png' },
       { name: 'Competidor 3', img: 'plan/plan3.png' },
@@ -1565,8 +1573,8 @@ export const pricing = {
       },
       { label: 'App ingresos y gastos', values: [true, 'Básica', false, false] },
       { label: 'App + IA maximización ingresos', values: ['App Movecar', false, true, false] },
-      { label: 'Flexibilidad en cuotas', values: ['Caso a caso', 'Hasta 7 cuotas', false, false] },
-      { label: 'Soporte Operacional 24/7', values: [true, true, 'Solo técnico', true] },
+      { label: 'Flexibilidad en cuotas', values: ['Pie + 3 cuotas', 'Hasta 7 cuotas', false, false] },
+      { label: 'Emergencias 24/7', values: [true, true, 'Solo técnico', true] },
       { label: 'Capacitación integrada App', values: ['Todos los modelos', false, false, false] },
       {
         label: 'Estaciones de carga',

@@ -3,7 +3,9 @@
  * PREGUNTAS FRECUENTES — contenido completo del sitio.
  * ------------------------------------------------------------
  * Base: "MOVECAR_Preguntas_Frecuentes_Web_v4.1", corregida en nov-2026
- * contra el QA (contratos AM/PM v1.7 y Full v1.3; ver FAQ v5.0). Si la web
+ * contra el QA (contratos AM/PM v1.7 y Full v1.3; ver FAQ v5.0), los Términos
+ * y Condiciones v1.6, la Política de Privacidad MOVERENT v1.3 y el Contrato
+ * de Arrendamiento Planes Full v1.3 (falta contrastar el contrato AM/PM v1.7). Si la web
  * difiere del contrato, prevalece el contrato. Pendiente: reemplazar por el
  * texto íntegro de la FAQ v5.0 cuando Legal lo apruebe.
  *
@@ -108,7 +110,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Me pueden rechazar en el proceso?',
         a: [
-          'Sí. En la etapa de precalificación y en la entrevista existen puntos de decisión donde Movecar.pro puede no aprobar la postulación, principalmente si no se cumplen los requisitos mínimos de perfil, documentación o ajuste al modelo. Si no eres aprobado, puedes volver a postular después de 3 meses.',
+          'Sí. En la etapa de precalificación y en la entrevista existen puntos de decisión donde Movecar.pro puede no aprobar la postulación, principalmente si no se cumplen los requisitos mínimos de perfil, documentación o ajuste al modelo. Aun cumpliendo los requisitos, Movecar.pro puede no aprobar una postulación según su evaluación de riesgo, sin obligación de informar la causa específica. Si no eres aprobado, puedes volver a postular 3 meses después de la comunicación del rechazo, o antes si acreditas un cambio en los antecedentes evaluados.',
         ],
       },
     ],
@@ -163,6 +165,9 @@ export const faqCategories: FaqCategory[] = [
               'Multas de tránsito',
               'TAG y peajes',
               'Deducible por siniestro: 10 UF por evento, como tope máximo',
+              'Limpieza interior y exterior del vehículo',
+              'Reemplazo de neumáticos por rotura, desgaste anormal o daño atribuible al conductor',
+              'Reparaciones derivadas de descuido, mal uso o carga de combustible incorrecto',
             ],
           },
         ],
@@ -188,13 +193,13 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿El kilometraje tiene límite?',
         a: [
-          'Puedes recorrer los kilómetros que necesites. El valor por km se cobra solo hasta el tope semanal de tu plan (1.100 AM y MoveElectric PM, 1.200 MoveGas PM, 1.400 Full Gas, 1.500 Full Electric). Si tu kilometraje semanal supera en más de 30% el promedio de la flota durante 4 semanas, te avisamos y tienes 2 semanas para regularizarlo.',
+          'Puedes recorrer los kilómetros que necesites. El valor por km se cobra solo hasta el tope semanal de tu plan (1.100 AM y MoveElectric PM, 1.200 MoveGas PM, 1.400 Full Gas, 1.500 Full Electric). Si tu kilometraje semanal supera en más de 30% el promedio de la flota (en los planes Full, el promedio de los vehículos Full) durante 4 semanas, te avisamos y tienes 2 semanas para regularizarlo.',
         ],
       },
       {
         q: '¿Puedo hacer viajes hacia o desde el aeropuerto?',
         a: [
-          'No. Mientras no esté operativo el Registro de la Ley N° 21.553, no se opera en aeropuertos, porque hay alto riesgo de fiscalización y retención del auto. Si de todas formas el auto es retenido, el arriendo de los días de retención se descuenta en un 100% siempre que estés al día en tus pagos y colabores con la recuperación del vehículo. Los costos de multa, grúa y bodegaje siguen siendo de tu cargo.',
+          'No. Mientras no esté operativo el Registro de la Ley N° 21.553, no se opera en aeropuertos, porque hay alto riesgo de fiscalización y retención del auto. Si de todas formas el auto es retenido, el arriendo se sigue cobrando completo mientras no esté disponible, y las multas, grúa, bodegaje y gastos de recuperación son de tu cargo. Debes colaborar en recuperarlo y, si compartes el auto, compensar al otro conductor por los turnos que pierda.',
         ],
       },
     ],
@@ -207,13 +212,13 @@ export const faqCategories: FaqCategory[] = [
         q: '¿Cuánto es la garantía y cómo se paga?',
         a: [
           'La garantía es de $350.000. Puedes pagarla al contado, o con un pie de $175.000 al recibir el auto más 3 cuotas semanales. Otras formas de pago se evalúan caso a caso.',
-          'Además, firmas un pagaré complementario por hasta 60 UF en los planes AM y PM, y por hasta 90 UF en ambos planes Full (Full Gas y Full Electric). Respalda las obligaciones del contrato y solo se cobra si quedan deudas impagas 15 días después de tu Liquidación Final de Salida.',
+          'Además, firmas un pagaré complementario por hasta 60 UF en los planes AM y PM, y por hasta 90 UF en ambos planes Full (Full Gas y Full Electric). Respalda las obligaciones del contrato. Solo se completa si el saldo de tu Liquidación Final de Salida queda impago 15 días corridos después de que te la comunicamos, salvo que hayamos aprobado por escrito un plan de pago.',
         ],
       },
       {
         q: '¿Me devuelven la garantía cuando termino el contrato?',
         a: [
-          'Sí. Al devolver el auto emitimos tu Liquidación Final de Salida y te devolvemos la garantía por transferencia dentro de 30 días corridos desde esa liquidación, descontando lo que quede pendiente: multas, TAG, deducibles o daños. Si hay cargos que todavía no se pueden calcular, como multas que aún no llegan, retenemos solo el monto estimado de esos cargos, con su detalle, y te devolvemos el resto cuando se conozcan, con un máximo de 90 días.',
+          'Sí. Al devolver el auto emitimos tu Liquidación Final de Salida y te devolvemos la garantía por transferencia dentro de 30 días corridos desde la emisión de esa liquidación, descontando lo que quede pendiente: multas, TAG, deducibles o daños. Si hay cargos que todavía no se pueden calcular, como multas que aún no llegan, retenemos solo el monto estimado de esos cargos, con su detalle, y te devolvemos el resto en el plazo señalado. Lo retenido se liquida dentro de los 15 días corridos desde que el cargo queda determinado y, en todo caso, a más tardar 90 días corridos desde que devolviste el auto.',
         ],
       },
       {
@@ -297,6 +302,14 @@ export const faqCategories: FaqCategory[] = [
         ],
       },
       {
+        q: '¿Dónde debo guardar el auto cuando no lo uso?',
+        a: [
+          'En un estacionamiento protegido (cerrado, privado o con vigilancia) ubicado en la dirección de guarda que declaraste en tu contrato. Si cambias esa dirección, debes avisarlo antes.',
+          'Dejarlo de noche en la vía pública o en otro lugar sin aviso previo es un incumplimiento, y es grave si contribuye a un siniestro o a que el seguro rechace la cobertura.',
+          'La primera vez que el auto pernocta fuera de un recinto cerrado y seguro recibes una notificación; la segunda y tercera tienen multa de 5 UF cada una, y la cuarta termina el contrato.',
+        ],
+      },
+      {
         q: '¿El auto tiene GPS y telemetría?',
         a: [
           'Sí. Todos los vehículos cuentan con sistemas de telemetría y monitoreo GPS activos las 24 horas. Estos registran ubicación, velocidad, kilometraje, tiempos de operación y otros parámetros de conducción. Al firmar el contrato, el conductor autoriza expresamente este monitoreo. Manipular o desactivar estos sistemas es una falta grave.',
@@ -323,7 +336,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Qué debo hacer si tengo un accidente?',
         a: [
-          'Debes informar a Movecar.pro a más tardar dentro de 2 horas desde el siniestro y, además:',
+          'Debes contactar a Soporte Movecar.pro de inmediato, con un máximo de 2 horas desde el siniestro. No avisar a tiempo tiene multa de 3 UF más el deducible que corresponda; si se repite, 5 UF y término del contrato. Además:',
           {
             list: [
               'Registrar fotográficamente el evento',
@@ -338,7 +351,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Cuánto tengo que pagar si choco el auto?',
         a: [
-          'Si la cobertura aplica, pagas un deducible de 10 UF por evento, como tope máximo. Si la reparación cuesta menos, pagas solo su costo. Puedes pagarlo en cuotas semanales de $100.000. Si el siniestro ocurre en una situación excluida (alcohol, fuga, uso no autorizado), respondes por el 100% de los daños.',
+          'Si la cobertura aplica, pagas un deducible de 10 UF por evento, como tope máximo. Si la reparación cuesta menos, pagas solo su costo. Puedes pagarlo en cuotas semanales de $100.000. No lo pagas si el daño lo causó un tercero plenamente identificado e indiscutiblemente responsable, con los antecedentes que exige tu contrato, y el seguro aplica la rebaja o Movecar.pro recupera el total. Si el siniestro ocurre en una situación excluida (alcohol, fuga, uso no autorizado), respondes por el 100% de los daños.',
         ],
       },
       {
@@ -460,6 +473,18 @@ export const faqCategories: FaqCategory[] = [
         ],
       },
       {
+        q: '¿Cuánto tiempo guardan mis datos?',
+        a: [
+          'Mientras sean necesarios para la finalidad por la que se recogieron, incluyendo la relación contractual y los plazos legales posteriores. Si postulas y no llegas a incorporarte, se conservan 36 meses y luego se eliminan o anonimizan.',
+        ],
+      },
+      {
+        q: '¿Puedo pedir que una persona revise un cargo automático?',
+        a: [
+          'Sí. Si un cargo o incumplimiento detectado automáticamente (por ejemplo, velocidad o viajes interregionales) te afecta, puedes pedir revisión humana, dar tu versión e impugnarlo. Respondemos dentro de 10 días hábiles y, mientras la revisión está pendiente, el cargo objetado no es exigible.',
+        ],
+      },
+      {
         q: '¿Mis datos se comparten con terceros?',
         a: [
           'Solo en casos necesarios para la operación: entre MOVERENT SpA y MOVECOLLECT SpA para ejecutar el modelo contractual, con la aseguradora para gestión de siniestros, con proveedores tecnológicos, talleres y con autoridades cuando exista obligación legal. Nunca se comercializan datos personales.',
@@ -468,7 +493,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: '¿Puedo pedir que borren mis datos?',
         a: [
-          'Sí. Tienes derecho a solicitar acceso, rectificación, supresión, oposición, portabilidad y bloqueo temporal de tus datos, conforme a la Ley N° 21.719, que entra en vigencia en diciembre de 2026. Puedes ejercerlos escribiendo a privacidad@movecar.pro.',
+          'Sí. Tienes derecho a solicitar acceso, rectificación, supresión, oposición, portabilidad y bloqueo temporal de tus datos, conforme a la Ley N° 21.719, que entra en vigencia en diciembre de 2026. Puedes ejercerlos escribiendo a privacidad@movecar.pro e indicando si tu solicitud es para MOVERENT SpA o MOVECOLLECT SpA. MOVERENT responde dentro de 25 días corridos, plazo que puede prorrogarse una vez.',
         ],
       },
     ],

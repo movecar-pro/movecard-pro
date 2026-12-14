@@ -126,7 +126,7 @@ export const faqCategories: FaqCategory[] = [
               'Full Electric (eléctrico, 24 horas) — 5,95 UF/semana',
               'MoveGas AM (bencinero, turno diurno): horario 06:00 a 18:00 hrs — 1,9 UF/semana',
               'MoveGas PM (bencinero, turno vespertino y nocturno): horario 18:00 a 06:00 hrs — 2,9 UF/semana',
-              'Full Gas (bencinero, 24 horas) — 4,9 UF/semana',
+              'Full Gas (bencinero, 24 horas) — 3,49 UF/semana',
             ],
           },
         ],
